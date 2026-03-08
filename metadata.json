@@ -1,0 +1,8 @@
+{
+  "name": "ScholarAI - Academic Command Center",
+  "description": "An advanced E-Learning and tutoring platform designed for high school and college students. Features AI-powered note-taking, summaries, detailed subject explanations, and project assistance with local persistent storage.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
